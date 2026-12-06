@@ -82,7 +82,7 @@ export const CARD_META: Record<
   },
   VAR: {
     name: 'VAR',
-    desc: 'En un partido ya jugado cambias UN gol del resultado solo para ti o para un rival (el resto ni se entera). Vale hasta 24 h después del último finalizado de su jornada, aunque sea de la anterior. Tu propio VAR manda sobre el ajeno. No entra sobre su FINALISSIMA ni contra el Autobús.',
+    desc: 'En un partido ya jugado cambias UN gol del resultado solo para ti o para un rival (el resto ni se entera). Vale hasta 24 h después del último finalizado de su jornada, aunque sea de la anterior. Tu propio VAR manda sobre el ajeno. No entra sobre su FINALISSIMA, ni sobre quien ya jugó Autobús, Doble o nada, o se aplicó su propio VAR en ese partido.',
     reveal: 'Pública al instante.',
     needsRival: false,
     needsBet: false,
@@ -98,7 +98,7 @@ export const CARD_META: Record<
   },
   CANCHERO: {
     name: 'El canchero',
-    desc: 'Elige quién ganará la jornada (puedes ser tú). Si empata o lidera por puntos de partidos, te llevas 5 puntos. Solo antes de empezar la jornada.',
+    desc: 'Elige quién ganará la jornada (puedes ser tú). Si empata o lidera por puntos de partidos, te llevas 5 puntos. Vale mientras se hayan jugado 5 partidos o menos, como la dupla.',
     reveal: 'Pública al instante.',
     needsRival: false,
     needsBet: false,
